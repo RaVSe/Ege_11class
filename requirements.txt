@@ -1,0 +1,3 @@
+# Jupyter kernel for working with notebooks in VS Code.
+# Version used in the existing course environment; Python >= 3.10.
+ipykernel==7.3.0

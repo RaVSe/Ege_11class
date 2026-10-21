@@ -1,0 +1,24 @@
+# Python environments and caches
+venv/
+venv.backup/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Local secrets and operating system files
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+desktop.ini
+~$*

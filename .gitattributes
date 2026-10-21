@@ -1,0 +1,13 @@
+* text=auto
+
+*.md text eol=lf
+*.py text eol=lf
+*.ipynb text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+*.jpg binary
+*.jpeg binary
+*.png binary

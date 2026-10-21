@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="490" viewBox="0 0 1120 490" role="img" aria-labelledby="title desc">
+  <title id="title">Сопоставление столбцов таблицы истинности с переменными</title>
+  <desc id="desc">Столбцы таблицы из задания слева направо соответствуют переменным z, y, x, w.</desc>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #172033; }
+    .title { font-size: 26px; font-weight: 700; }
+    .caption { font-size: 19px; font-weight: 600; }
+    .head { font-size: 23px; font-weight: 700; text-anchor: middle; }
+    .cell { font-size: 22px; text-anchor: middle; }
+    .note { font-size: 18px; }
+    .answer { font-size: 25px; font-weight: 700; }
+    .grid { stroke: #8a96a8; stroke-width: 1.5; }
+  </style>
+  <rect width="1120" height="490" rx="18" fill="#f8fafc"/>
+  <text x="40" y="48" class="title">Как сопоставить столбцы</text>
+  <text x="40" y="89" class="caption">Вывод программы: F = 0</text>
+  <text x="620" y="89" class="caption">Таблица из задания</text>
+
+  <!-- Each variable keeps its colour in both tables. -->
+  <rect x="40" y="110" width="95" height="200" fill="#fff0dc"/>
+  <rect x="135" y="110" width="95" height="200" fill="#eee8ff"/>
+  <rect x="230" y="110" width="95" height="200" fill="#dceeff"/>
+  <rect x="325" y="110" width="95" height="200" fill="#e1f5e9"/>
+  <rect x="620" y="110" width="95" height="200" fill="#dceeff"/>
+  <rect x="715" y="110" width="95" height="200" fill="#eee8ff"/>
+  <rect x="810" y="110" width="95" height="200" fill="#fff0dc"/>
+  <rect x="905" y="110" width="95" height="200" fill="#e1f5e9"/>
+  <rect x="1000" y="110" width="80" height="200" fill="#e9edf2"/>
+  <path class="grid" fill="none" d="M40 110H420V310H40Z M135 110V310 M230 110V310 M325 110V310 M40 160H420 M40 210H420 M40 260H420 M620 110H1080V310H620Z M715 110V310 M810 110V310 M905 110V310 M1000 110V310 M620 160H1080 M620 210H1080 M620 260H1080"/>
+
+  <g class="head"><text x="87" y="143">x</text><text x="182" y="143">y</text><text x="277" y="143">z</text><text x="372" y="143">w</text><text x="667" y="143">?</text><text x="762" y="143">?</text><text x="857" y="143">?</text><text x="952" y="143">?</text><text x="1040" y="143">F</text></g>
+  <g class="cell">
+    <text x="87" y="193">0</text><text x="182" y="193">1</text><text x="277" y="193">0</text><text x="372" y="193">0</text>
+    <text x="87" y="243">1</text><text x="182" y="243">1</text><text x="277" y="243">0</text><text x="372" y="243">0</text>
+    <text x="87" y="293">1</text><text x="182" y="293">1</text><text x="277" y="293">1</text><text x="372" y="293">0</text>
+    <text x="667" y="193">0</text><text x="762" y="193">1</text><text x="857" y="193">0</text><text x="952" y="193">0</text><text x="1040" y="193">0</text>
+    <text x="667" y="243">0</text><text x="762" y="243">1</text><text x="857" y="243">1</text><text x="952" y="243">0</text><text x="1040" y="243">0</text>
+    <text x="667" y="293">1</text><text x="762" y="293">1</text><text x="857" y="293">1</text><text x="952" y="293">0</text><text x="1040" y="293">0</text>
+  </g>
+  <text x="467" y="207" font-size="42" fill="#64748b">→</text>
+  <text x="40" y="350" class="note">Сравниваем значения по каждому столбцу сверху вниз:</text>
+  <g font-size="19" font-weight="600">
+    <text x="40" y="389" fill="#2873ae">0, 0, 1 → z</text>
+    <text x="285" y="389" fill="#7655ad">1, 1, 1 → y</text>
+    <text x="525" y="389" fill="#b66b18">0, 1, 1 → x</text>
+    <text x="765" y="389" fill="#338553">0, 0, 0 → w</text>
+  </g>
+  <rect x="40" y="417" width="1040" height="49" rx="10" fill="#e8eef7"/>
+  <text x="57" y="450" class="answer">Ответ: zyxw</text>
+</svg>
