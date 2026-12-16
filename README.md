@@ -4,24 +4,45 @@
 
 ## Материалы
 
-| Раздел | Тема | Ноутбук |
-| --- | --- | --- |
-| [ЕГЭ, задание № 2](01-ege/task-02/README.md) | Логические выражения и таблицы истинности | [Открыть задания и решения](01-ege/task-02/solutions.ipynb) |
+- [Python с нуля для ЕГЭ (уровень 60+)](ege_python_60plus.ipynb) — единый учебный блокнот с теорией и практикой.
 
-В ноутбуке есть разобранные примеры и ячейки с комментарием `# Ваше решение`. Эти ячейки предназначены для написания кода вместе с учениками. Ответы для проверки приведены после соответствующих заданий.
+### Практикумы ЕГЭ 2027 по номерам (формат OpenFIPI, 3 уровня сложности, скрытые решения)
+
+В каждом `practice.ipynb` собрано по **9 актуальных задач** из открытого банка [OpenFIPI](https://openfipi.devinf.ru/tasks_ege/) (3 базовых → 3 средних → 3 сложных). Под каждой задачей оставлена ячейка `# Ваше решение`, а ответ и эталонный код на Python скрыты в отдельных сворачиваемых блоках.
+
+| Раздел | Тема | Практикум ЕГЭ 2027 | Доп. материалы | Кому из группы (знают базу) |
+| --- | --- | --- | --- | --- |
+| [ЕГЭ, задание № 2](01-ege/task-02/README.md) | Логические выражения и таблицы истинности | [practice.ipynb](01-ege/task-02/practice.ipynb) | [solutions.ipynb](01-ege/task-02/solutions.ipynb) | Уч. 1, Уч. 2, Уч. 3 |
+| [ЕГЭ, задание № 5](01-ege/task-05/README.md) | Анализ алгоритмов (системы счисления, строки) | [practice.ipynb](01-ege/task-05/practice.ipynb) | — | Уч. 2 |
+| [ЕГЭ, задание № 6](01-ege/task-06/README.md) | Исполнитель Черепаха | [practice.ipynb](01-ege/task-06/practice.ipynb) | — | Уч. 2 |
+| [ЕГЭ, задание № 7](01-ege/task-07/README.md) | Кодирование графики, звука и передача данных | [practice.ipynb](01-ege/task-07/practice.ipynb) | — | Уч. 1, Уч. 2, Уч. 3, Уч. 4 |
+| [ЕГЭ, задание № 8](01-ege/task-08/README.md) | Комбинаторика (слова и числа, `itertools`) | [practice.ipynb](01-ege/task-08/practice.ipynb) | — | Уч. 2 |
+| [ЕГЭ, задание № 11](01-ege/task-11/README.md) | Вычисление количества информации | [practice.ipynb](01-ege/task-11/practice.ipynb) | — | Уч. 1, Уч. 4 |
+| [ЕГЭ, задание № 13](01-ege/task-13/README.md) | IP-адресация и маски сетей (`ipaddress`) | [practice.ipynb](01-ege/task-13/practice.ipynb) | — | Уч. 1 |
+| [ЕГЭ, задание № 14](01-ege/task-14/README.md) | Позиционные системы счисления | [practice.ipynb](01-ege/task-14/practice.ipynb) | — | Уч. 1, Уч. 2 |
+| [ЕГЭ, задание № 15](01-ege/task-15/README.md) | Алгебра логики (`ДЕЛ`, битовые маски, плоскость, отрезки) | [practice.ipynb](01-ege/task-15/practice.ipynb) | [solution.ipynb](01-ege/task-15/solution.ipynb) | Уч. 1, Уч. 2 |
 
 ## Структура
 
 ```text
 01-ege/
-└── task-02/
-    ├── README.md
-    ├── solutions.ipynb
-    └── assets/              # Иллюстрации к заданиям
+├── task-02/
+│   ├── README.md
+│   ├── practice.ipynb       # 9 задач ЕГЭ 2027 (скрытые ответы и решения)
+│   ├── solutions.ipynb      # Разобранные примеры и классная работа
+│   └── assets/              # Иллюстрации к заданиям
+├── task-05/                 # README.md + practice.ipynb
+├── task-06/                 # README.md + practice.ipynb
+├── task-07/                 # README.md + practice.ipynb
+├── task-08/                 # README.md + practice.ipynb
+├── task-11/                 # README.md + practice.ipynb
+├── task-13/                 # README.md + practice.ipynb
+├── task-14/                 # README.md + practice.ipynb
+├── task-15/                 # README.md + practice.ipynb + solution.ipynb
+└── task-19-21/              # Резерв под теорию игр
+ege_python_60plus.ipynb      # Общий курс Python с нуля (60+)
 requirements.txt             # Зависимости для запуска ноутбуков
 ```
-
-Новые темы можно добавлять в отдельные папки `task-03`, `task-04` и далее. Иллюстрации каждой темы хранятся в её папке `assets`.
 
 ## Работа в VS Code на Windows
 
